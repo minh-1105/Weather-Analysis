@@ -1,0 +1,10 @@
+[server]
+runOnSave = true
+headless = true
+port = 8501
+
+[theme]
+primaryColor = "#fa1e1eff"
+backgroundColor = ""
+textColor = "#060606ff"
+font = "sans serif"
